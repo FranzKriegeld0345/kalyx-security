@@ -1,0 +1,30 @@
+{
+    "name": "bencebakos/kalyx-security",
+    "description": "Kalyx security layer: sessions, CSRF protection, password sign-in, policies, rate limits and signed tokens.",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://github.com/FranzKriegeld0345/kalyx",
+    "support": {
+        "issues": "https://github.com/FranzKriegeld0345/kalyx/issues",
+        "source": "https://github.com/FranzKriegeld0345/kalyx/tree/main/packages/security"
+    },
+    "keywords": ["security", "session", "csrf", "authentication", "authorization", "rate limit"],
+    "require": {
+        "php": ">=8.4",
+        "bencebakos/kalyx-core": "self.version",
+        "psr/http-message": "^2.0",
+        "psr/http-server-handler": "^1.0",
+        "psr/http-server-middleware": "^1.0"
+    },
+    "suggest": {
+        "bencebakos/kalyx-db": "To keep sessions in the database",
+        "bencebakos/kalyx-view": "For $csrf and $auth in templates",
+        "bencebakos/kalyx-console": "For kalyx key:generate and session:clear"
+    },
+    "autoload": {
+        "psr-4": {
+            "Kalyx\\Security\\": "src/"
+        }
+    },
+    "minimum-stability": "stable"
+}
